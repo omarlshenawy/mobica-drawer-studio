@@ -18,7 +18,8 @@ interface DesignState {
 }
 const initial: CabinetSpec = {
   width: 1200, height: 900, depth: 500, boardThickness: 18, backThickness: 9,
-  frontGap: 3, drawerCount: 4, construction: "independent", equalHeights: true,\n  runnerClearance: 13, drawerSideThickness: 12, drawerBottomThickness: 6,
+  frontGap: 3, drawerCount: 4, construction: "independent", equalHeights: true,
+  runnerClearance: 13, drawerSideThickness: 12, drawerBottomThickness: 6,
   drawers: createDefaultDrawers(4, 1200, 500)
 };
 export const useDesignStore = create<DesignState>((set) => ({
